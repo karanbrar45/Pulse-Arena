@@ -1,0 +1,16 @@
+# Secrets: never commit
+**/config/passwords.yaml
+**/config/firebase_service_account_key.json
+.env
+
+# Dart / Flutter
+.dart_tool/
+build/
+**/web/app
+.serverpod/
+
+# Editors and agents
+.idea/
+.vscode/mcp.json
+.mcp.json
+.scloud/
