@@ -1,0 +1,32 @@
+### A live room. Players join it with a short code.
+class: ArenaRoom
+table: arena_room
+fields:
+  ### Four-letter join code, for example KXQP.
+  code: String
+  ### Title shown on the host screen.
+  title: String
+  ### SHA-256 hash of the host token. Never leaves the server.
+  hostTokenHash: String, scope=serverOnly
+  ### Current phase.
+  phase: RoomPhase
+  ### Index of the current round, -1 while in the lobby.
+  currentRound: int
+  ### When the current round opened (or opens, for tug-of-war).
+  roundStartedAt: DateTime?
+  ### When the current round closes.
+  roundEndsAt: DateTime?
+  ### Language code used for voice narration, for example en-IN or hi-IN.
+  language: String
+  ### Tug-of-war pulls for team red in the current tug round.
+  tugRed: int
+  ### Tug-of-war pulls for team blue in the current tug round.
+  tugBlue: int
+  ### When the room was created.
+  createdAt: DateTime
+  ### When the room ended, if it has.
+  endedAt: DateTime?
+indexes:
+  arena_room_code_idx:
+    fields: code
+    unique: true

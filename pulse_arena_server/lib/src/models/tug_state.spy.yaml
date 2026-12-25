@@ -1,0 +1,7 @@
+### Live tug-of-war totals.
+class: TugState
+fields:
+  red: int
+  blue: int
+  startsAt: DateTime?
+  endsAt: DateTime?

@@ -1,0 +1,20 @@
+### A player's answer to one round.
+class: ArenaAnswer
+table: arena_answer
+fields:
+  ### The round answered. Deleted with the round.
+  roundId: int, relation(parent=arena_round, onDelete=Cascade)
+  ### The player who answered. Deleted with the player.
+  playerId: int, relation(parent=arena_player, onDelete=Cascade)
+  ### The option chosen.
+  choiceIndex: int
+  ### Milliseconds from the round opening to the answer.
+  msTaken: int
+  ### Points awarded when the round was revealed.
+  points: int
+  ### When the answer arrived.
+  answeredAt: DateTime
+indexes:
+  arena_answer_round_player_idx:
+    fields: roundId, playerId
+    unique: true

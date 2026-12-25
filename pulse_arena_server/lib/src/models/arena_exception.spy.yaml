@@ -1,0 +1,4 @@
+### A friendly error the app can show as it is.
+exception: ArenaException
+fields:
+  message: String

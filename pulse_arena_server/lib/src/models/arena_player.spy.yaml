@@ -1,0 +1,25 @@
+### A player in a room. Anonymous: a nickname and an emoji avatar.
+class: ArenaPlayer
+table: arena_player
+fields:
+  ### The room this player belongs to. Deleted with the room.
+  roomId: int, relation(parent=arena_room, onDelete=Cascade)
+  ### Nickname, unique within the room.
+  nickname: String
+  ### Emoji avatar.
+  avatar: String
+  ### Team for tug-of-war: 0 is red, 1 is blue.
+  team: int
+  ### Total score.
+  score: int
+  ### Number of correct quiz answers in a row.
+  streak: int
+  ### Points earned in the latest round.
+  lastPoints: int
+  ### SHA-256 hash of the player token. Never leaves the server.
+  tokenHash: String, scope=serverOnly
+  ### When the player joined.
+  joinedAt: DateTime
+indexes:
+  arena_player_room_idx:
+    fields: roomId

@@ -1,0 +1,14 @@
+### The kind of live event pushed to every screen in a room.
+enum: ArenaEventType
+serialized: byName
+values:
+  ### A full room snapshot. Sent on connect and on every phase change.
+  - snapshot
+  ### Answer progress for the open question (count, and live poll counts).
+  - progress
+  ### A player sent an emoji reaction.
+  - reaction
+  ### Tug-of-war totals changed.
+  - tug
+  ### The room was closed by the host.
+  - closed

@@ -1,0 +1,11 @@
+### A round drafted from the host's voice through Gnani speech-to-text.
+class: VoiceDraft
+fields:
+  ### Full transcript as Gnani returned it.
+  transcript: String
+  ### Language Gnani detected, for example pa-IN.
+  languageCode: String?
+  kind: RoundKind
+  prompt: String
+  options: List<String>
+  correctIndex: int?

@@ -1,0 +1,10 @@
+### The kind of round the host can put in a deck.
+enum: RoundKind
+serialized: byName
+values:
+  ### A question with one correct option. Faster correct answers score more.
+  - quiz
+  ### A question with no correct option. Results update live on every screen.
+  - poll
+  ### Two teams tap their phones as fast as they can to pull a rope.
+  - tug

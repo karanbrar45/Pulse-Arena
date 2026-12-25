@@ -1,0 +1,14 @@
+### Public view of the current round. The correct option and the answer
+### counts of a quiz are only filled in after the reveal.
+class: RoundView
+fields:
+  index: int
+  total: int
+  kind: RoundKind
+  prompt: String
+  options: List<String>
+  timeLimitSeconds: int
+  startedAt: DateTime?
+  endsAt: DateTime?
+  correctIndex: int?
+  counts: List<int>?

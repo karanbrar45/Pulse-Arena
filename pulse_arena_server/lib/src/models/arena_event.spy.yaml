@@ -1,0 +1,9 @@
+### One live event on a room's stream. Only the fields for its type are set.
+class: ArenaEvent
+fields:
+  type: ArenaEventType
+  snapshot: RoomSnapshot?
+  reaction: ReactionView?
+  answeredCount: int?
+  liveCounts: List<int>?
+  tug: TugState?

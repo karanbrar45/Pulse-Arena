@@ -1,0 +1,8 @@
+### Returned to the host when a room is created. Keep the token private:
+### it is the only proof that this device runs the room.
+class: HostSession
+fields:
+  roomCode: String
+  hostToken: String
+  title: String
+  language: String

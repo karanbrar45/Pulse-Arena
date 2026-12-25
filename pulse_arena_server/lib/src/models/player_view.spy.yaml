@@ -1,0 +1,12 @@
+### Public view of a player, safe to send to every screen.
+class: PlayerView
+fields:
+  id: int
+  nickname: String
+  avatar: String
+  team: int
+  score: int
+  streak: int
+  lastPoints: int
+  ### True while the player's phone has a live connection.
+  online: bool

@@ -1,0 +1,23 @@
+### One round of a room's deck.
+class: ArenaRound
+table: arena_round
+fields:
+  ### The room this round belongs to. Deleted with the room.
+  roomId: int, relation(parent=arena_room, onDelete=Cascade)
+  ### Position in the deck, starting at 0.
+  orderIndex: int
+  ### Quiz, poll or tug-of-war.
+  kind: RoundKind
+  ### The question or instruction.
+  prompt: String
+  ### Answer options (2 to 4). For tug-of-war these are the team names.
+  options: List<String>
+  ### Index of the correct option for a quiz. Server only, so phones
+  ### can never read the answer early.
+  correctIndex: int?, scope=serverOnly
+  ### Seconds the round stays open.
+  timeLimitSeconds: int
+indexes:
+  arena_round_room_order_idx:
+    fields: roomId, orderIndex
+    unique: true

@@ -1,0 +1,11 @@
+### Returned to a player on join. The phone stores it to rejoin after a
+### refresh or a dropped connection.
+class: PlayerSession
+fields:
+  roomCode: String
+  playerId: int
+  playerToken: String
+  nickname: String
+  avatar: String
+  ### 0 is red, 1 is blue.
+  team: int

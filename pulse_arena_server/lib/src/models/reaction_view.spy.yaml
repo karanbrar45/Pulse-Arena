@@ -1,0 +1,6 @@
+### An emoji reaction that floats up on the host screen.
+class: ReactionView
+fields:
+  emoji: String
+  nickname: String
+  team: int

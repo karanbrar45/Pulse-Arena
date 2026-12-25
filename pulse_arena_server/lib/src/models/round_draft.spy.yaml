@@ -1,0 +1,9 @@
+### A round as the host writes it, before the room is created.
+class: RoundDraft
+fields:
+  kind: RoundKind
+  prompt: String
+  options: List<String>
+  ### Required for a quiz, ignored for polls and tug-of-war.
+  correctIndex: int?
+  timeLimitSeconds: int

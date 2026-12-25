@@ -1,0 +1,18 @@
+### The phase a room is in. The host screen and every phone render from it.
+enum: RoomPhase
+serialized: byName
+values:
+  ### Players are joining. The host screen shows the code and QR.
+  - lobby
+  ### A quiz or poll question is open for answers.
+  - question
+  ### Answers are closed and the result is shown.
+  - reveal
+  ### The leaderboard is shown between rounds.
+  - leaderboard
+  ### A tug-of-war round is running.
+  - tug
+  ### The tug-of-war result is shown.
+  - tugResult
+  ### The session is over. Final podium.
+  - ended

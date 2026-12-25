@@ -1,0 +1,16 @@
+### Everything a screen needs to draw the room. Late joiners get one on
+### connect, so they always see the current state.
+class: RoomSnapshot
+fields:
+  code: String
+  title: String
+  language: String
+  phase: RoomPhase
+  ### Sorted by score, highest first.
+  players: List<PlayerView>
+  round: RoundView?
+  roundCount: int
+  answeredCount: int
+  tug: TugState?
+  ### Server clock, so phones can correct their countdowns.
+  serverTime: DateTime
